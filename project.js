@@ -78,7 +78,7 @@
     reducedMotion.addEventListener("change",()=>{if(reducedMotion.matches)clips.forEach(clip=>clip.pause());});
   }
   const caseList=document.querySelector("[data-case-list]");
-  projects.forEach(item=>{
+  projects.filter(item=>!item.hidden||item.id===project.id).forEach(item=>{
     const li=document.createElement("li");const link=document.createElement("a");
     link.href="project.html?project="+item.id;link.textContent=item.brand+" — "+item.title;
     if(item.id===project.id)link.setAttribute("aria-current","page");

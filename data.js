@@ -19,7 +19,31 @@ window.PROJECTS = [
       "1B5KmvbjK-o",
       "GFyfAYxZ96w"
     ],
-    "finalCopy": true
+    "finalCopy": true,
+    "galleryLayout": "full",
+    "gallery": [
+      {
+        "src": "assets/wtg-mud-2000.webp",
+        "srcset": "assets/wtg-mud-640.webp 640w, assets/wtg-mud-1280.webp 1280w, assets/wtg-mud-2000.webp 2000w",
+        "width": 2000,
+        "height": 1118,
+        "alt": "A mud creature with flowers on its head draped over a child’s arm"
+      },
+      {
+        "src": "assets/wtg-ocean-2000.webp",
+        "srcset": "assets/wtg-ocean-640.webp 640w, assets/wtg-ocean-1280.webp 1280w, assets/wtg-ocean-2000.webp 2000w",
+        "width": 2000,
+        "height": 1118,
+        "alt": "Starfish, seaweed and octopus tentacles wrapped around a child’s arm"
+      },
+      {
+        "src": "assets/wtg-billboard-2000.webp",
+        "srcset": "assets/wtg-billboard-640.webp 640w, assets/wtg-billboard-1280.webp 1280w, assets/wtg-billboard-2000.webp 2000w",
+        "width": 2000,
+        "height": 1116,
+        "alt": "Wherever they go billboard under a railway bridge"
+      }
+    ]
   },
   {
     "id": "lays-messi-messages",
