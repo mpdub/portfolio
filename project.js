@@ -31,8 +31,9 @@
     films.innerHTML='<img class="case-still" src="'+escape(project.stillImage)+'" srcset="'+escape(project.stillSrcset)+'" sizes="93vw" width="1912" height="1068" alt="My Moni banking avatar in the Bank of New Zealand app" decoding="async">';
   }else if(videoSources){
     films.innerHTML=videoSources.map((video,index)=>{
-      const title=escape(project.title+" — film "+(index+1));
-      return '<div class="film-block"><div class="film-frame'+(project.videoAspects?.[index]==="portrait"?' is-portrait':'')+'"><iframe src="'+escape(video.src)+'" title="'+title+'" loading="eager" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="film-label"><a href="'+escape(video.url)+'" target="_blank" rel="noopener noreferrer">Watch on '+video.provider+'</a></div></div>';
+      const name=project.videoTitles?.[index];
+      const title=escape(project.title+" — "+(name||"film "+(index+1)));
+      return '<div class="film-block"><div class="film-frame'+(project.videoAspects?.[index]==="portrait"?' is-portrait':'')+'"><iframe src="'+escape(video.src)+'" title="'+title+'" loading="eager" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="film-label">'+(name?escape(name)+' · ':'')+'<a href="'+escape(video.url)+'" target="_blank" rel="noopener noreferrer">Watch on '+video.provider+'</a></div></div>';
     }).join("");
   }else{
     films.innerHTML=Array.from({length:project.films},(_,index)=>{

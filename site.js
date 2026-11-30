@@ -1,5 +1,5 @@
 (function(){
-  const projects=window.PROJECTS||[];
+  const projects=(window.PROJECTS||[]).filter(project=>!project.hidden);
   const total=String(projects.length).padStart(2,"0");
   const grid=document.querySelector("[data-project-grid]");
   function card(project,index){
