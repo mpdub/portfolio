@@ -370,7 +370,17 @@ window.PROJECTS = [
     "videos": [
       "F1q102JnSj4"
     ],
-    "finalCopy": true
+    "finalCopy": true,
+    "galleryLayout": "full",
+    "gallery": [
+      {
+        "src": "assets/ig-activations.webp",
+        "srcset": "assets/ig-activations-640.webp 640w, assets/ig-activations.webp 1566w",
+        "width": 1566,
+        "height": 774,
+        "alt": "IG brand in use: DTM sponsorship, trade show activations, the 2023 annual report and a slot-car racing stand"
+      }
+    ]
   },
   {
     "id": "lays-champions-league",
